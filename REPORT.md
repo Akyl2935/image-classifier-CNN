@@ -1,7 +1,6 @@
 # Image Classification Report: Cars vs Bikes
 
 **Student:** Akyl Abdrakhmanov  
-**Student ID:** 41984  
 **Course:** Deep Learning Lab 01  
 **Project:** Binary Image Classification Assignment  
 **Date:** 2024
