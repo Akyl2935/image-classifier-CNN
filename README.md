@@ -1,7 +1,6 @@
 # Car vs Bike Image Classifier
 
 **Student:** Akyl Abdrakhmanov  
-**Student ID:** 41984  
 **Course:** Deep Learning Lab 01  
 **Project:** Binary Image Classification
 
